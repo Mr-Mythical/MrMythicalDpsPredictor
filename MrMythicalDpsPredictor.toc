@@ -1,4 +1,4 @@
-## Interface: 120100
+## Interface: 120107
 ## Title: Mr. Mythical: DPS Predictor & Gearing Dashboard
 ## Notes: Gearing dashboard for your best loadout from your bags or the season, optimal crest upgrades, and Great Vault advice - powered by a neural-net DPS prediction model.
 ## Author: Braunerr
