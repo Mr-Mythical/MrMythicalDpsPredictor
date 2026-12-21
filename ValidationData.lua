@@ -3,11 +3,11 @@ local V = {}
 
 V.has_data = true
 V.run_id = "validate-20261026T193106.085231Z"
-V.checked_at = "2026-12-20T03:04:10.203955+00:00"
-V.checked_label = "2026-12-20 03:04"
+V.checked_at = "2026-12-21T02:52:04.071837+00:00"
+V.checked_label = "2026-12-21 02:52"
 V.status = "up_to_date"
-V.confirmed_at = "2026-12-20T03:04:10.203955+00:00"
-V.confirmed_label = "2026-12-20 03:04"
+V.confirmed_at = "2026-12-21T02:52:04.071837+00:00"
+V.confirmed_label = "2026-12-21 02:52"
 V.is_full_run = true
 V.is_current = true
 V.overall = {
